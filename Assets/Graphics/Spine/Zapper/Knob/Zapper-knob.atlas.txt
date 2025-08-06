@@ -1,0 +1,111 @@
+
+Zapper-knob.png
+size: 764,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx/04/0
+  rotate: false
+  xy: 411, 2
+  size: 146, 168
+  orig: 200, 175
+  offset: 19, 4
+  index: -1
+Fx/04/1
+  rotate: false
+  xy: 256, 8
+  size: 153, 162
+  orig: 200, 175
+  offset: 8, 3
+  index: -1
+Fx/04/2
+  rotate: false
+  xy: 256, 361
+  size: 189, 151
+  orig: 200, 175
+  offset: 3, 9
+  index: -1
+Fx/04/3
+  rotate: true
+  xy: 447, 172
+  size: 189, 143
+  orig: 200, 175
+  offset: 4, 11
+  index: -1
+Fx/04/4
+  rotate: true
+  xy: 631, 334
+  size: 178, 131
+  orig: 200, 175
+  offset: 15, 14
+  index: -1
+Fx/04/5
+  rotate: true
+  xy: 592, 142
+  size: 182, 144
+  orig: 200, 175
+  offset: 15, 21
+  index: -1
+Fx/04/6
+  rotate: false
+  xy: 447, 363
+  size: 182, 149
+  orig: 200, 175
+  offset: 7, 13
+  index: -1
+Fx/04/7
+  rotate: true
+  xy: 256, 198
+  size: 161, 149
+  orig: 200, 175
+  offset: 14, 12
+  index: -1
+Zapper-light
+  rotate: false
+  xy: 592, 326
+  size: 37, 14
+  orig: 39, 16
+  offset: 1, 1
+  index: -1
+Zapper1
+  rotate: true
+  xy: 559, 20
+  size: 120, 95
+  orig: 122, 97
+  offset: 1, 1
+  index: -1
+Zapper1-light
+  rotate: true
+  xy: 656, 20
+  size: 120, 95
+  orig: 122, 97
+  offset: 1, 1
+  index: -1
+Zapper2
+  rotate: true
+  xy: 738, 295
+  size: 37, 14
+  orig: 39, 16
+  offset: 1, 1
+  index: -1
+Zapper3
+  rotate: true
+  xy: 592, 342
+  size: 19, 29
+  orig: 21, 31
+  offset: 1, 1
+  index: -1
+dazibao_001@2x
+  rotate: true
+  xy: 2, 259
+  size: 253, 252
+  orig: 265, 264
+  offset: 6, 7
+  index: -1
+dazibao_w
+  rotate: true
+  xy: 2, 4
+  size: 253, 252
+  orig: 265, 264
+  offset: 6, 7
+  index: -1

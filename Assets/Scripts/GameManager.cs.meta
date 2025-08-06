@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 91fe8e7a6cc1bd4419d9317ec76e6881
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - coinSpawner: {instanceID: 0}
+  - zapperSpawner: {fileID: 6890135422969389986, guid: 02a8339c84765d5449325690a5433b2f, type: 3}
+  - rocketSpawner: {instanceID: 0}
+  - coinText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,111 @@
+
+Laser.png
+size: 1816,572
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 473
+  size: 1472, 96
+  orig: 1472, 98
+  offset: 0, 1
+  index: -1
+Fx/01/0
+  rotate: false
+  xy: 786, 286
+  size: 270, 185
+  orig: 300, 309
+  offset: 25, 10
+  index: -1
+Fx/01/1
+  rotate: true
+  xy: 1025, 2
+  size: 168, 195
+  orig: 300, 309
+  offset: 64, 9
+  index: -1
+Fx/01/2
+  rotate: true
+  xy: 1058, 172
+  size: 299, 301
+  orig: 300, 309
+  offset: 0, 8
+  index: -1
+Fx/01/3
+  rotate: true
+  xy: 274, 7
+  size: 233, 261
+  orig: 300, 309
+  offset: 42, 1
+  index: -1
+Fx/02/0
+  rotate: false
+  xy: 2, 242
+  size: 271, 229
+  orig: 271, 270
+  offset: 0, 5
+  index: -1
+Fx/02/1
+  rotate: false
+  xy: 275, 260
+  size: 261, 211
+  orig: 271, 270
+  offset: 5, 12
+  index: -1
+Fx/02/2
+  rotate: true
+  xy: 2, 5
+  size: 224, 270
+  orig: 271, 270
+  offset: 24, 0
+  index: -1
+Fx/02/3
+  rotate: true
+  xy: 537, 47
+  size: 211, 261
+  orig: 271, 270
+  offset: 32, 7
+  index: -1
+Fx/02/4
+  rotate: true
+  xy: 538, 267
+  size: 204, 246
+  orig: 271, 270
+  offset: 32, 15
+  index: -1
+Fx/02/5
+  rotate: true
+  xy: 800, 91
+  size: 193, 223
+  orig: 271, 270
+  offset: 29, 31
+  index: -1
+circle
+  rotate: false
+  xy: 1476, 231
+  size: 338, 338
+  orig: 338, 338
+  offset: 0, 0
+  index: -1
+laser
+  rotate: true
+  xy: 1361, 15
+  size: 214, 197
+  orig: 214, 197
+  offset: 0, 0
+  index: -1
+laser-fx
+  rotate: true
+  xy: 1560, 15
+  size: 214, 197
+  orig: 214, 197
+  offset: 0, 0
+  index: -1
+light
+  rotate: true
+  xy: 1361, 307
+  size: 164, 79
+  orig: 166, 79
+  offset: 1, 0
+  index: -1
